@@ -150,7 +150,7 @@ Các hình ảnh kiểm thử được lưu trong thư mục `screenshots`.
 | <img width="1007" height="452" alt="image" src="https://github.com/user-attachments/assets/3ebc7b89-5c18-4079-bb56-59857d7f1ea1" /> | Giao diện tải dữ liệu thành công |
 | <img width="1001" height="523" alt="image" src="https://github.com/user-attachments/assets/11fd6279-a6b3-46b9-a55f-f79e3c567bd9" /> | Giao diện khi mất kết nối Internet |
 | <img width="994" height="530" alt="image" src="https://github.com/user-attachments/assets/e89d0434-f2b5-41c9-8e20-4ce269270e01" />
-<img width="1003" height="518" alt="image" src="https://github.com/user-attachments/assets/2c444299-3d35-43c1-b886-e389be0a1ffa" />| Giao diện tìm kiếm học liệu |
+<img width="1003" height="518" alt="image" src="https://github.com/user-attachments/assets/2c444299-3d35-43c1-b886-e389be0a1ffa" />| Giao diện tìm kiếm học liệu 
 
 ## 10. Ghi chú thực hành với PLAI
 
