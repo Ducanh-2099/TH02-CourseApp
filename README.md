@@ -69,7 +69,7 @@ npx expo start
 
 - Giao diện tìm kiếm: <img width="994" height="530" alt="image" src="https://github.com/user-attachments/assets/e89d0434-f2b5-41c9-8e20-4ce269270e01" />
 
-                      <img width="1003" height="518" alt="image" src="https://github.com/user-attachments/assets/2c444299-3d35-43c1-b886-e389be0a1ffa" />
+<img width="1003" height="518" alt="image" src="https://github.com/user-attachments/assets/2c444299-3d35-43c1-b886-e389be0a1ffa" />
     
 ## 9. Ghi chú thực hành với AI (PLAI)
 - Đã tìm hiểu cách sử dụng trạng thái Loading.
