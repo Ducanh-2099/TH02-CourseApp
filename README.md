@@ -135,9 +135,9 @@ Kết quả mong đợi: Ứng dụng lọc bài viết theo tiêu đề hoặc 
 
 ## 8. Kết quả tự kiểm thử
 
-- Có mạng: CHƯA THỬ
-- Mất mạng và tải lại: CHƯA THỬ
-- Tìm kiếm không có kết quả: CHƯA THỬ
+- Có mạng: ĐÃ THỬ
+- Mất mạng và tải lại: ĐÃ THỬ
+- Tìm kiếm không có kết quả: ĐÃ THỬ
 
 Sau khi kiểm thử thực tế, cập nhật trạng thái tương ứng thành PASS hoặc FAIL.
 
@@ -160,10 +160,3 @@ Các hình ảnh kiểm thử được lưu trong thư mục `screenshots`.
 - Đã tìm hiểu cách xử lý lỗi khi mất kết nối Internet.
 - Đã tự chỉnh sửa phần xử lý lỗi và kiểm tra lại chương trình.
 
-## 11. Kết luận
-
-Ứng dụng hoàn thành các chức năng cơ bản của bài thực hành TH02: đọc dữ liệu JSON từ REST API, hiển thị danh sách, tìm kiếm học liệu, xử lý trạng thái tải dữ liệu và hỗ trợ tải lại khi xảy ra lỗi kết nối.
-
-## 12. Thông tin GitHub
-
-Repository: LINK_GITHUB
